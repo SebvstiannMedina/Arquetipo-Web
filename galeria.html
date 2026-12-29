@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería | Arquetipo</title>
+    <meta name="description" content="Fotos de la planta y las sucursales de Arquetipo.">
+    <meta name="theme-color" content="#0d0d0d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <link rel="stylesheet" href="./Assets/CSS/paginas.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <nav class="navbar" aria-label="Principal">
+            <a href="index.html" aria-label="Ir al inicio">
+                <img src="./Assets/IMG/logo-arquetipo.png" alt="Arquetipo" class="logo">
+            </a>
+
+            <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html" aria-current="page">Galería</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="contacto.html" class="btn-nav">Cotizar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)), url('./Assets/IMG/planta-manejo.jpg')">
+            <h1>Galería</h1>
+            <p>Conoce nuestra planta, nuestros equipos y nuestras sucursales.</p>
+        </section>
+
+        <!-- Para agregar una foto: copia una línea <button> y cambia el archivo y la descripción (alt) -->
+        <section class="gallery">
+            <div class="section-header">
+                <h2>Nuestra planta</h2>
+                <p>Haz clic en una foto para ampliarla.</p>
+            </div>
+            <div class="gallery-grid">
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-general.jpg" alt="Vista general de la planta, con puente grúa y cristales almacenados"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-corte.jpg" alt="Mesa de corte automatizado"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-manejo.jpg" alt="Traslado de una plancha de cristal de gran formato"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-operario.jpg" alt="Cristal avanzando por la línea de producción"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-linea.jpg" alt="Operario trabajando en la línea de producción"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-planchas.jpg" alt="Planchas de cristal almacenadas en la planta"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-terminacion.jpg" alt="Revisión de una pieza de cristal en la mesa de trabajo"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/planta-equipo.jpg" alt="Integrante del equipo junto a planchas de cristal"></button>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <div class="section-header"><h2>Nuestras sucursales</h2></div>
+            <div class="gallery-grid">
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/sucursal-santiago.jpg" alt="Sucursal Santiago"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/sucursal-quilicura.jpg" alt="Sucursal Quilicura"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/sucursal-coquimbo.jpg" alt="Sucursal Coquimbo"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/sucursal-antofagasta.jpg" alt="Sucursal Antofagasta"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/sucursal-talca.jpg" alt="Sucursal Talca"></button>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="section-header"><h2>Productos y despacho</h2></div>
+            <div class="gallery-grid">
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/producto-templados.jpg" alt="Cristales templados"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/producto-aluminio.jpg" alt="Perfiles de aluminio"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/producto-quincalleria.jpg" alt="Manillas para ventana"></button>
+                <button type="button" class="foto-btn"><img loading="lazy" src="./Assets/IMG/despacho-camion.jpg" alt="Camión de la flota de Arquetipo"></button>
+            </div>
+        </section>
+
+        <dialog class="visor" id="visor" aria-label="Foto ampliada">
+            <button type="button" class="visor__cerrar" aria-label="Cerrar">×</button>
+            <img alt="">
+            <p></p>
+        </dialog>
+
+        <section class="cta">
+            <h2>¿Tienes un proyecto en mente?</h2>
+            <p>Cuéntanos qué necesitas y te asesoramos.</p>
+            <a href="contacto.html" class="btn-primary">Solicitar Cotización</a>
+        </section>
+    </main>
+
+    <footer class="footer footer--full">
+        <div class="footer__grid">
+            <div>
+                <h2>Arquetipo</h2>
+                <p>Cristales, aluminio y quincallería para proyectos en todo Chile.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="galeria.html">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sucursales.html">Sucursales</a>
+                <a href="despacho.html">Despacho</a>
+                <a href="documentos.html">Documentos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer__contacto">
+                <a href="tel:+56227835800">(56-2) 2783 58 00</a>
+                <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                <span>Exposición 1354, Santiago</span>
+                <a href="https://www.instagram.com/arquetipo_sa" target="_blank" rel="noopener">Instagram: @arquetipo_sa</a>
+            </div>
+        </div>
+        <p>© 2026 Arquetipo — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./Assets/JS/script.js"></script>
+    <script src="./Assets/JS/paginas.js"></script>
+</body>
+
+</html>

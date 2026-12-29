@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guías y documentos | Arquetipo</title>
+    <meta name="description" content="Descarga los catálogos de perfiles de aluminio y del Sistema Superior con quiebre térmico de Arquetipo.">
+    <meta name="theme-color" content="#0d0d0d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <link rel="stylesheet" href="./Assets/CSS/paginas.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <nav class="navbar" aria-label="Principal">
+            <a href="index.html" aria-label="Ir al inicio">
+                <img src="./Assets/IMG/logo-arquetipo.png" alt="Arquetipo" class="logo">
+            </a>
+
+            <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="contacto.html" class="btn-nav">Cotizar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)), url('./Assets/IMG/producto-aluminio.jpg')">
+            <h1>Guías y documentos</h1>
+            <p>Descarga nuestros catálogos para planificar tu proyecto.</p>
+        </section>
+
+        <!-- Para agregar un documento: copia el PDF a Assets/DOCS y duplica un <li> -->
+        <section class="bloque">
+            <ul class="documentos">
+                <li>
+                    <div>
+                        <h2>Catálogo de perfiles de aluminio</h2>
+                        <p>Perfiles de aluminio Arquetipo. PDF, 1,9 MB</p>
+                    </div>
+                    <a href="./Assets/DOCS/catalogo-aluminios.pdf" class="btn-primary" download aria-label="Descargar Catálogo de perfiles de aluminio">Descargar</a>
+                </li>
+                <li>
+                    <div>
+                        <h2>Catálogo Sistema Superior QT</h2>
+                        <p>Línea propia con quiebre térmico. PDF, 5,2 MB</p>
+                    </div>
+                    <a href="./Assets/DOCS/catalogo-sistema-superior-qt.pdf" class="btn-primary" download aria-label="Descargar Catálogo Sistema Superior QT">Descargar</a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="cta">
+            <h2>¿Buscas información de otro producto?</h2>
+            <p>Pídenos los detalles de cristales, termopaneles, blindados o quincallería.</p>
+            <a href="contacto.html" class="btn-primary">Pedir información</a>
+        </section>
+    </main>
+
+    <footer class="footer footer--full">
+        <div class="footer__grid">
+            <div>
+                <h2>Arquetipo</h2>
+                <p>Cristales, aluminio y quincallería para proyectos en todo Chile.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="galeria.html">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sucursales.html">Sucursales</a>
+                <a href="despacho.html">Despacho</a>
+                <a href="documentos.html">Documentos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer__contacto">
+                <a href="tel:+56227835800">(56-2) 2783 58 00</a>
+                <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                <span>Exposición 1354, Santiago</span>
+                <a href="https://www.instagram.com/arquetipo_sa" target="_blank" rel="noopener">Instagram: @arquetipo_sa</a>
+            </div>
+        </div>
+        <p>© 2026 Arquetipo — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./Assets/JS/script.js"></script>
+    <script src="./Assets/JS/paginas.js"></script>
+</body>
+
+</html>

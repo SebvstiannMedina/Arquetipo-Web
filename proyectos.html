@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Arquetipo</title>
+    <meta name="description" content="Soluciones en cristal y aluminio para proyectos corporativos, comerciales, industriales y residenciales.">
+    <meta name="theme-color" content="#0d0d0d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <link rel="stylesheet" href="./Assets/CSS/paginas.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <nav class="navbar" aria-label="Principal">
+            <a href="index.html" aria-label="Ir al inicio">
+                <img src="./Assets/IMG/logo-arquetipo.png" alt="Arquetipo" class="logo">
+            </a>
+
+            <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="proyectos.html" aria-current="page">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="contacto.html" class="btn-nav">Cotizar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)), url('./Assets/IMG/sucursal-quilicura.jpg')">
+            <h1>Proyectos</h1>
+            <p>Soluciones en cristal y aluminio para cada tipo de obra.</p>
+        </section>
+
+        <section class="bloque">
+            <div class="section-header">
+                <h2>¿Qué tipo de proyecto tienes?</h2>
+                <p>Estas son las soluciones más habituales para cada uno.</p>
+            </div>
+            <div class="dos-col">
+                <article class="feature-card">
+                    <h3>Corporativo</h3>
+                    <p>Oficinas luminosas, con privacidad y menos ruido.</p>
+                    <ul class="lista">
+                        <li>Divisiones de oficina</li>
+                        <li>Salas de reuniones</li>
+                        <li>Fachadas</li>
+                    </ul>
+                    <p><strong>Productos:</strong> Templados, laminados y aluminio</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Comercial</h3>
+                    <p>Locales que muestran bien sus productos y resisten el uso diario.</p>
+                    <ul class="lista">
+                        <li>Vitrinas</li>
+                        <li>Puertas de vidrio</li>
+                        <li>Protección de cajas</li>
+                    </ul>
+                    <p><strong>Productos:</strong> Templados, blindados y quincallería</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Industrial</h3>
+                    <p>Suministro para obras de mayor escala y trabajos en serie.</p>
+                    <ul class="lista">
+                        <li>Ventanas en volumen</li>
+                        <li>Cierres y divisiones</li>
+                        <li>Piezas repetidas</li>
+                    </ul>
+                    <p><strong>Productos:</strong> Cristales, aluminio y corte a medida</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Residencial</h3>
+                    <p>Hogares más cómodos, seguros y silenciosos.</p>
+                    <ul class="lista">
+                        <li>Ventanales</li>
+                        <li>Mamparas y barandas</li>
+                        <li>Pérgolas y mesas</li>
+                    </ul>
+                    <p><strong>Productos:</strong> Termopaneles, templados y laminados</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROYECTOS REALIZADOS
+             Cuando tengas fotos y nombres de obras reales, quita este comentario y completa una tarjeta por obra:
+
+        <section class="projects">
+            <div class="section-header dark"><h2>Proyectos realizados</h2></div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img loading="lazy" src="./Assets/IMG/tu-obra.jpg" alt="Descripción de la obra">
+                    <div class="project-info">
+                        <span>Tipo de proyecto</span>
+                        <h3>Nombre de la obra, ciudad</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+        -->
+
+        <section class="bloque bloque--negro">
+            <div class="section-header dark"><h2>De la idea a la entrega</h2></div>
+            <ol class="valores pasos">
+                <li><h3>Cuéntanos</h3><p>Nos envías medidas, fotos o planos de lo que necesitas.</p></li>
+                <li><h3>Asesoría</h3><p>Te recomendamos el producto y preparamos la cotización.</p></li>
+                <li><h3>Fabricación</h3><p>Cortamos, pulimos y templamos según lo acordado.</p></li>
+                <li><h3>Despacho</h3><p>Enviamos tu pedido a cualquier punto del país.</p></li>
+            </ol>
+        </section>
+
+        <section class="cta">
+            <h2>Partamos por el tuyo</h2>
+            <p>Cuéntanos de qué se trata y te respondemos a la brevedad.</p>
+            <a href="contacto.html" class="btn-primary">Solicitar Cotización</a>
+        </section>
+    </main>
+
+    <footer class="footer footer--full">
+        <div class="footer__grid">
+            <div>
+                <h2>Arquetipo</h2>
+                <p>Cristales, aluminio y quincallería para proyectos en todo Chile.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="galeria.html">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sucursales.html">Sucursales</a>
+                <a href="despacho.html">Despacho</a>
+                <a href="documentos.html">Documentos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer__contacto">
+                <a href="tel:+56227835800">(56-2) 2783 58 00</a>
+                <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                <span>Exposición 1354, Santiago</span>
+                <a href="https://www.instagram.com/arquetipo_sa" target="_blank" rel="noopener">Instagram: @arquetipo_sa</a>
+            </div>
+        </div>
+        <p>© 2026 Arquetipo — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./Assets/JS/script.js"></script>
+    <script src="./Assets/JS/paginas.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Arquetipo</title>
+    <meta name="description" content="Solicita tu cotización de cristales, termopaneles, aluminio y quincallería a la sucursal más cercana.">
+    <meta name="theme-color" content="#0d0d0d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <link rel="stylesheet" href="./Assets/CSS/paginas.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <nav class="navbar" aria-label="Principal">
+            <a href="index.html" aria-label="Ir al inicio">
+                <img src="./Assets/IMG/logo-arquetipo.png" alt="Arquetipo" class="logo">
+            </a>
+
+            <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+
+            <a href="contacto.html" class="btn-nav">Cotizar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)), url('./Assets/IMG/sucursal-santiago.jpg')">
+            <h1>Solicita tu cotización</h1>
+            <p>Elige los productos, anota las medidas y te responderemos a la brevedad.</p>
+        </section>
+
+        <section class="cotizador">
+            <form class="cotizador__cols" id="cotizador" novalidate>
+                <div class="cotizador__pasos">
+
+                    <fieldset class="paso">
+                        <legend>1. ¿Qué necesitas?</legend>
+                        <p class="paso__ayuda">Toca un producto para agregarlo. Puedes repetirlo si tienes medidas distintas.</p>
+                        <div class="opciones">
+                            <button type="button" class="opcion" data-producto="Templados">
+                                <img src="./Assets/IMG/producto-templados.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Templados</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Templados Laminados">
+                                <img src="./Assets/IMG/producto-laminados.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Templados Laminados</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Vidrios Blindados">
+                                <img src="./Assets/IMG/producto-blindados.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Vidrios Blindados</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Termopaneles">
+                                <img src="./Assets/IMG/producto-termopaneles.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Termopaneles</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Cristales">
+                                <img src="./Assets/IMG/producto-cristales.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Cristales</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Aluminio">
+                                <img src="./Assets/IMG/producto-aluminio.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Aluminio</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Quincallería">
+                                <img src="./Assets/IMG/producto-quincalleria.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Quincallería</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                            <button type="button" class="opcion" data-producto="Corte y Pulido">
+                                <img src="./Assets/IMG/producto-corte.jpg" alt="" width="800" height="533">
+                                <span class="opcion__nombre">Corte y Pulido</span>
+                                <span class="opcion__estado">Agregar</span>
+                            </button>
+                        </div>
+                        <p class="solo-lector" id="piezas-aviso" role="status"></p>
+                        <ul class="piezas" id="piezas"></ul>
+                        <p class="form-error" id="piezas-error" role="alert"></p>
+
+                        <div class="form-group">
+                            <label for="mensaje">Detalles del proyecto</label>
+                            <textarea id="mensaje" name="mensaje" aria-describedby="mensaje-ayuda"></textarea>
+                            <p class="paso__ayuda" id="mensaje-ayuda">¿No sabes qué elegir? Cuéntanos dónde se va a instalar y te asesoramos.</p>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="paso">
+                        <legend>2. ¿Qué sucursal te queda mejor?</legend>
+                        <div class="sucursal-opciones">
+                            <label><input type="radio" name="sucursal" value="distribuidora@arquetipo.cl" data-nombre="Santiago" checked><span>Santiago</span></label>
+                            <label><input type="radio" name="sucursal" value="distribuidora@arquetipo.cl" data-nombre="Quilicura"><span>Quilicura</span></label>
+                            <label><input type="radio" name="sucursal" value="ventascoquimbo@arquetipo.cl" data-nombre="Coquimbo"><span>Coquimbo</span></label>
+                            <label><input type="radio" name="sucursal" value="antofagasta@arquetipo.cl" data-nombre="Antofagasta"><span>Antofagasta</span></label>
+                            <label><input type="radio" name="sucursal" value="talca@arquetipo.cl" data-nombre="Talca"><span>Talca</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="paso">
+                        <legend>3. ¿Cómo te contactamos?</legend>
+                        <div class="datos">
+                            <div class="form-group">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="nombre-error">
+                                <p class="form-error" id="nombre-error"></p>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                                <p class="form-error" id="email-error"></p>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono (opcional)</label>
+                                <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="empresa">Empresa (opcional)</label>
+                                <input type="text" id="empresa" name="empresa" autocomplete="organization">
+                            </div>
+                            <div class="form-group">
+                                <label for="region">Región de despacho (opcional)</label>
+                                <select id="region" name="region">
+                                    <option value="">Selecciona una región</option>
+                                    <option>Arica y Parinacota</option>
+                                    <option>Tarapacá</option>
+                                    <option>Antofagasta</option>
+                                    <option>Atacama</option>
+                                    <option>Coquimbo</option>
+                                    <option>Valparaíso</option>
+                                    <option>Metropolitana de Santiago</option>
+                                    <option>Libertador General Bernardo O'Higgins</option>
+                                    <option>Maule</option>
+                                    <option>Ñuble</option>
+                                    <option>Biobío</option>
+                                    <option>La Araucanía</option>
+                                    <option>Los Ríos</option>
+                                    <option>Los Lagos</option>
+                                    <option>Aysén</option>
+                                    <option>Magallanes</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="comuna">Comuna de despacho (opcional)</label>
+                                <input type="text" id="comuna" name="comuna" autocomplete="address-level2">
+                            </div>
+                        </div>
+                    </fieldset>
+                </div>
+
+                <aside class="resumen" aria-label="Resumen de tu solicitud">
+                    <h2>Tu solicitud</h2>
+                    <p id="resumen-vacio">Aquí verás los productos que agregues.</p>
+                    <ul id="resumen-lista"></ul>
+                    <p class="resumen__fila">Superficie aproximada <strong id="resumen-total"></strong></p>
+                    <p class="resumen__fila">Sucursal <strong id="resumen-sucursal"></strong></p>
+                    <button type="submit" class="btn-primary">Continuar en mi correo</button>
+                    <button type="button" class="resumen__copiar" id="copiar">Copiar solicitud</button>
+                    <p class="resumen__mensaje" id="formMessage" role="status">Se abrirá tu correo con la solicitud lista para enviar.</p>
+                </aside>
+            </form>
+
+            <template id="pieza">
+                <li class="pieza">
+                    <span class="pieza__nombre"></span>
+                    <label data-medida>Ancho (cm)<input type="number" data-campo="ancho" min="1" step="any" inputmode="decimal"></label>
+                    <label data-medida>Alto (cm)<input type="number" data-campo="alto" min="1" step="any" inputmode="decimal"></label>
+                    <label>Cantidad<input type="number" data-campo="cantidad" min="1" step="1" value="1" required inputmode="numeric"></label>
+                    <button type="button" class="pieza__quitar">×</button>
+                </li>
+            </template>
+        </section>
+
+        <section class="cta">
+            <h2>¿Prefieres hablar con nosotros?</h2>
+            <p>Llámanos al <a href="tel:+56227835800">(56-2) 2783 58 00</a> o escribe a <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>.</p>
+            <a href="sucursales.html" class="btn-primary">Ver Sucursales</a>
+        </section>
+    </main>
+
+    <footer class="footer footer--full">
+        <div class="footer__grid">
+            <div>
+                <h2>Arquetipo</h2>
+                <p>Cristales, aluminio y quincallería para proyectos en todo Chile.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="galeria.html">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sucursales.html">Sucursales</a>
+                <a href="despacho.html">Despacho</a>
+                <a href="documentos.html">Documentos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer__contacto">
+                <a href="tel:+56227835800">(56-2) 2783 58 00</a>
+                <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                <span>Exposición 1354, Santiago</span>
+                <a href="https://www.instagram.com/arquetipo_sa" target="_blank" rel="noopener">Instagram: @arquetipo_sa</a>
+            </div>
+        </div>
+        <p>© 2026 Arquetipo — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./Assets/JS/script.js"></script>
+    <script src="./Assets/JS/paginas.js"></script>
+    <script src="./Assets/JS/cotizador.js"></script>
+</body>
+
+</html>
