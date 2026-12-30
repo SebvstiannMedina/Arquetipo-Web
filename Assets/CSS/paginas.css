@@ -163,11 +163,6 @@ h1, h2, .page-hero p { text-wrap: balance; }
     cursor: pointer;
 }
 
-/* ===== Sucursales ===== */
-.sucursales-grid { grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); }
-.sucursal-content h2 { margin-bottom: 14px; font-size: 1.4rem; }
-.sucursal-dir, .sucursal-tel { font-size: 1.05rem; }
-.sucursal-tel { gap: 2px 18px; }
 .enlace { font-weight: 600; text-underline-offset: 4px; }
 
 /* ===== Contacto: cotizador ===== */
@@ -333,10 +328,8 @@ h1, h2, .page-hero p { text-wrap: balance; }
 
 /* ===== Despacho y documentos ===== */
 .dos-col--centrada { align-items: center; gap: 60px; }
-.texto h2, .texto-centro h2 { margin-bottom: 14px; font-size: clamp(1.7rem, 3.5vw, 2.2rem); line-height: 1.2; }
-.texto p, .texto-centro p { margin-bottom: 26px; font-size: 1.1rem; color: #555; }
-.texto-centro { max-width: 720px; margin: 0 auto; text-align: center; }
-.texto-centro p { margin-bottom: 0; }
+.texto h2 { margin-bottom: 14px; font-size: clamp(1.7rem, 3.5vw, 2.2rem); line-height: 1.2; }
+.texto p { margin-bottom: 26px; font-size: 1.1rem; color: #555; }
 .valores--3 { grid-template-columns: repeat(3, 1fr); }
 .valores h2 { margin-bottom: 8px; font-size: 1.4rem; color: var(--yellow); }
 
@@ -352,23 +345,6 @@ h1, h2, .page-hero p { text-wrap: balance; }
 .documentos h2 { margin-bottom: 4px; font-size: 1.35rem; line-height: 1.25; }
 .documentos p { color: #555; }
 
-/* ===== Footer ===== */
-.footer--full { padding: 60px 8% 28px; font-size: 1rem; }
-.footer__grid {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 40px;
-    max-width: 1200px;
-    margin: 0 auto 44px;
-    text-align: left;
-    color: #ccc;
-}
-.footer__grid h2 { margin-bottom: 8px; color: var(--white); font-size: 1.4rem; }
-.footer__grid nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; align-content: start; }
-.footer__grid a { text-decoration: none; }
-.footer__grid a:hover { color: var(--yellow); }
-.footer__contacto { display: flex; flex-direction: column; gap: 8px; }
-
 /* ===== Responsive ===== */
 @media (max-width: 992px) {
     .valores { grid-template-columns: 1fr 1fr; }
@@ -378,15 +354,12 @@ h1, h2, .page-hero p { text-wrap: balance; }
 }
 
 @media (max-width: 768px) {
-    .menu { visibility: hidden; }
-    .menu.is-open { visibility: visible; }
-    .menu a::after { display: none; }
 
     .page-hero { padding: 150px 20px 70px; }
     .valores--3 { grid-template-columns: 1fr; }
     .dos-col--centrada { gap: 36px; }
     .bloque { padding: 70px 6%; }
-    .dos-col, .detalle__item, .footer__grid { grid-template-columns: 1fr; }
+    .dos-col, .detalle__item { grid-template-columns: 1fr; }
     .detalle__item:nth-child(even) .detalle__img { order: 0; }
     .detalle__img { min-height: 230px; }
     .cotizador { padding: 50px 16px; }

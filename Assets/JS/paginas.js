@@ -1,4 +1,4 @@
-// Menú de celular (todas las páginas, incluido el inicio), galería y formulario del inicio.
+// Menú de celular (todas las páginas, incluido el inicio), galería y sucursales del inicio.
 
 // ===== Menú de celular =====
 const navbar = document.querySelector('.navbar');
@@ -38,37 +38,13 @@ if (visor) {
     });
 }
 
-// ===== Formulario del inicio =====
-const formInicio = document.getElementById('contactForm');
-if (formInicio) {
-    const { nombre, email, mensaje } = formInicio.elements;
-    const aviso = document.getElementById('formMessage');
-    const correo = 'distribuidora@arquetipo.cl';
-
-    const avisar = (texto, tipo) => {
-        aviso.textContent = texto;
-        aviso.className = `form-message ${tipo}`;
-    };
-
-    formInicio.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        const revisiones = [
-            [nombre, 'Escribe tu nombre.'],
-            [email, 'Escribe un correo válido, por ejemplo nombre@correo.cl.'],
-            [mensaje, 'Cuéntanos brevemente qué necesitas.'],
-        ];
-        const falla = revisiones.find(([campo]) => !campo.checkValidity() || !campo.value.trim());
-        if (falla) {
-            avisar(falla[1], 'error');
-            falla[0].focus();
-            return;
-        }
-
-        // El sitio no tiene servidor: la solicitud se envía desde el correo del cliente
-        const asunto = `Cotización web - ${nombre.value.trim()}`;
-        const cuerpo = `Nombre: ${nombre.value.trim()}\r\nCorreo: ${email.value.trim()}\r\n\r\n${mensaje.value.trim()}`;
-        location.href = `mailto:${correo}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
-        avisar(`Presiona Enviar en tu correo para completar la solicitud. Si no se abrió, escríbenos a ${correo}.`, 'success');
+// ===== Sucursales del inicio: abrir un panel y cerrar los demás =====
+const paneles = document.querySelectorAll('.paneles:not(.paneles--abiertos) .panel');
+paneles.forEach((panel) => {
+    panel.querySelector('button').addEventListener('click', () => {
+        paneles.forEach((p) => {
+            p.classList.toggle('is-activo', p === panel);
+            p.querySelector('button').setAttribute('aria-expanded', String(p === panel));
+        });
     });
-}
+});

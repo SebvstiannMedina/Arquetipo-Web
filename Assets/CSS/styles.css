@@ -62,14 +62,14 @@ a{ color:inherit; }
     transition:.4s ease;
 }
 
-/* Línea superior amarilla */
+/* Línea superior amarilla: la capa cubre toda la barra para que la línea siga la curva de las esquinas */
 .navbar::before{
     content:"";
     position:absolute;
-    top:0; left:0;
-    width:100%; height:3px;
-    border-radius:20px 20px 0 0;
-    background:linear-gradient(90deg, var(--yellow), var(--yellow-warm), var(--yellow));
+    inset:-1px;
+    border-radius:inherit;
+    background:linear-gradient(90deg, var(--yellow), var(--yellow-warm), var(--yellow)) top / 100% 3px no-repeat;
+    pointer-events:none;
 }
 
 .navbar.scrolled{
@@ -407,6 +407,11 @@ a{ color:inherit; }
     margin:0 auto;
 }
 
+/* Inicio: las 3 fotos siempre en una fila, salvo en celular */
+@media (min-width: 601px){
+    #galeria .gallery-grid{ grid-template-columns:repeat(3, 1fr); }
+}
+
 .gallery-grid img{
     width:100%;
     height:280px;
@@ -431,11 +436,13 @@ a{ color:inherit; }
 
 .projects-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(340px, 1fr));
+    grid-template-columns:repeat(3, 1fr);
     gap:30px;
 }
 
 .project-card{
+    display:block;
+    text-decoration:none;
     position:relative;
     height:450px;
     overflow:hidden;
@@ -456,8 +463,8 @@ a{ color:inherit; }
     position:absolute;
     left:0; bottom:0;
     width:100%;
-    padding:30px;
-    background:linear-gradient(transparent, rgba(0,0,0,.95));
+    padding:110px 30px 30px;
+    background:linear-gradient(transparent, rgba(0,0,0,.8) 50%, rgba(0,0,0,.95));
 }
 
 .project-info span{
@@ -478,33 +485,24 @@ a{ color:inherit; }
    CONTACTO
 ========================================================= */
 .contacto{
-    padding:120px 8%;
-    background:var(--white);
-}
-
-.contacto__wrapper{
-    max-width:700px;
-    margin:0 auto;
-}
-
-.contacto__intro{
+    padding:100px 8%;
     text-align:center;
-    margin-bottom:40px;
+    background:var(--yellow-soft);
 }
 
 .contacto h2{
     font-size:clamp(1.9rem, 4vw, 2.4rem);
-    margin:15px 0;
-    color:var(--black);
+    line-height:1.2;
 }
 
-.contacto__intro p{ color:var(--gray); }
-
-.contacto__form{
-    display:flex;
-    flex-direction:column;
-    gap:20px;
+.contacto p{
+    max-width:560px;
+    margin:12px auto 32px;
+    font-size:1.1rem;
+    color:#444;
 }
+
+.contacto .btn-primary{ display:inline-block; }
 
 .form-group{
     display:flex;
@@ -541,21 +539,6 @@ a{ color:inherit; }
     box-shadow:0 0 0 3px rgba(255,193,7,.2);
 }
 
-.contacto__form .btn-primary{
-    width:100%;
-    text-align:center;
-    font-size:1rem;
-}
-
-.form-message{
-    margin-top:.5rem;
-    font-weight:500;
-    text-align:center;
-}
-
-.form-message.success{ color:#16a34a; }
-.form-message.error{ color:#dc2626; }
-
 /* =========================================================
    FOOTER
 ========================================================= */
@@ -568,17 +551,35 @@ a{ color:inherit; }
     border-top:2px solid var(--yellow);
 }
 
+.footer--full { padding: 60px 8% 28px; font-size: 1rem; }
+.footer__grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto 44px;
+    text-align: left;
+    color: #ccc;
+}
+.footer__grid h2 { margin-bottom: 8px; color: var(--white); font-size: 1.4rem; }
+.footer__grid nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; align-content: start; }
+.footer__grid a { text-decoration: none; }
+.footer__grid a:hover { color: var(--yellow); }
+.footer__contacto { display: flex; flex-direction: column; gap: 8px; }
+@media (max-width: 768px) {
+    .footer__grid { grid-template-columns: 1fr; }
+}
+
 /* =========================================================
    RESPONSIVE
 ========================================================= */
-@media (max-width: 992px){
+@media (max-width: 1200px){
     .navbar{ padding:14px 20px; }
     .menu{ gap:20px; }
 }
 
-@media (max-width: 768px){
-    .header{ padding:12px 0; }
-
+/* Menú con botón ☰ */
+@media (max-width: 992px){
     .navbar__toggle{ display:flex; }
 
     .menu{
@@ -595,16 +596,23 @@ a{ color:inherit; }
         transform:translateY(-20px);
         opacity:0;
         pointer-events:none;
-        transition:transform .35s ease, opacity .35s ease;
+        visibility:hidden;
+        transition:transform .35s ease, opacity .35s ease, visibility .35s;
     }
 
     .menu.is-open{
         transform:translateY(0);
         opacity:1;
         pointer-events:auto;
+        visibility:visible;
     }
 
     .btn-nav{ display:none; }
+    .menu a::after{ display:none; }
+}
+
+@media (max-width: 768px){
+    .header{ padding:12px 0; }
 
     .services,
     .about,
@@ -634,164 +642,149 @@ a{ color:inherit; }
     background: #ffffff; /* Fondo blanco puro para que resalten las tarjetas */
 }
 
-.sucursales-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
-    gap: 35px;
+@media (max-width: 768px) {
+    .sucursales { padding: 80px 6%; }
+}
+
+/* =========================================================
+   PANELES DE SUCURSALES (inicio y sucursales.html)
+========================================================= */
+.paneles__titulo,
+.paneles {
     max-width: 1280px;
     margin: 0 auto;
 }
 
-/* Tarjeta */
-.sucursal-card {
-    background: #ffffff;
-    /* Borde muy sutil, casi invisible */
-    border: 1px solid #eaeaea; 
-    border-radius: 16px;
-    overflow: hidden;
-    transition: all 0.4s ease;
+.paneles__titulo {
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    line-height: 1.15;
+    margin-bottom: 36px;
+}
+
+.paneles {
+    display: flex;
+    gap: 10px;
+    height: 460px;
+}
+
+.panel {
+    position: relative;
+    isolation: isolate;
+    flex: 1 1 0;
+    min-width: 0;
     display: flex;
     flex-direction: column;
-    position: relative;
-}
-
-/* Línea superior sutil que aparece al pasar el mouse */
-.sucursal-card::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0;
-    width: 100%; height: 4px;
-    background: #FFC107; /* Amarillo Arquetipo */
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.4s ease;
-    z-index: 10;
-}
-
-.sucursal-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.06); /* Sombra muy difuminada */
-    border-color: #fff;
-}
-
-.sucursal-card:hover::before {
-    transform: scaleX(1);
-}
-
-/* Imagen superior */
-.sucursal-img {
-    width: 100%;
-    height: 200px;
+    justify-content: flex-end;
+    padding: 22px 18px;
     overflow: hidden;
-    background: #f9f9f9;
+    color: var(--white);
+    background: var(--black-mute);
+    border-radius: 10px;
+    transition: flex-grow .45s cubic-bezier(.2, .8, .2, 1);
 }
 
-.sucursal-img img {
+.panel img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.6s ease;
 }
 
-.sucursal-card:hover .sucursal-img img {
-    transform: scale(1.04);
+/* Sombra para que el texto blanco se lea sobre la foto */
+.panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(transparent 25%, rgba(0,0,0,.88));
 }
 
-/* Contenido */
-.sucursal-content {
-    padding: 30px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    flex-grow: 1;
-}
+.panel :is(h2, h3) { font-size: 1.15rem; line-height: 1.3; }
 
-.sucursal-content h3 {
-    font-size: 1.3rem;
-    color: #111;
-    margin-bottom: 20px;
-    font-weight: 700;
-}
-
-/* Filas de dirección y teléfono */
-.sucursal-dir, 
-.sucursal-tel {
-    color: #666;
-    font-size: 0.95rem;
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    flex-wrap: wrap;
-}
-
-/* Pequeño detalle: el ícono del pin y teléfono un poco más grandes */
-.sucursal-dir span, 
-.sucursal-tel span {
-    font-size: 1.1rem;
-    opacity: 0.8;
-}
-
-.sucursal-dir a {
-    color: #FFC107; /* La flechita en amarillo */
-    text-decoration: none;
-    font-weight: bold;
-    transition: transform 0.2s;
-    display: inline-block;
-}
-
-.sucursal-dir a:hover {
-    transform: translateX(4px);
-}
-
-.sucursal-tel a {
-    color: #666;
-    text-decoration: none;
-    transition: color 0.3s;
-}
-
-.sucursal-tel a:hover {
-    color: #111;
-}
-
-/* Botón de correo (Estilo idéntico a tu captura) */
-.sucursal-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #FFF8E1; /* Amarillo súper pálido de fondo */
-    color: #111;
-    text-decoration: none;
+.panel button {
+    font: inherit;
     font-weight: 600;
-    font-size: 0.9rem;
-    padding: 12px 24px;
-    border-radius: 8px; 
-    border: 1px solid #FFE082; /* Borde amarillo suave */
-    margin-top: 20px;
-    transition: all 0.3s ease;
-    width: 100%;
-    max-width: 280px;
+    color: inherit;
+    text-align: left;
+    background: none;
+    border: 0;
+    cursor: pointer;
 }
 
-.sucursal-btn:hover {
-    background: #FFC107; /* Se vuelve amarillo sólido al pasar el mouse */
-    border-color: #FFC107;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+/* Cerrado: se puede hacer clic en toda la foto */
+.panel:not(.is-activo) button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+}
+.panel:not(.is-activo):hover h3 { color: var(--yellow); }
+
+.panel.is-activo { flex-grow: 4; padding: 28px; }
+.panel.is-activo :is(h2, h3) { font-size: 2rem; }
+
+.panel__datos { display: none; }
+.is-activo .panel__datos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 8px 28px;
+    margin-top: 8px;
+}
+.panel__datos > p:first-child { flex-basis: 100%; }
+.panel__datos a { text-decoration: none; }
+.panel__datos a:hover { text-decoration: underline; }
+
+.panel__datos .panel__ir {
+    margin-left: auto;
+    padding: 10px 20px;
+    font-weight: 600;
+    color: var(--black);
+    background: var(--yellow);
+    border-radius: 8px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .sucursales {
-        padding: 80px 6%;
-    }
-    
-    .sucursal-img {
-        height: 180px;
-    }
+.panel a:focus-visible,
+.panel.is-activo button:focus-visible { outline: 3px solid var(--yellow-warm); outline-offset: 3px; }
+.panel:not(.is-activo) button:focus-visible { outline: none; }
+.panel:not(.is-activo) button:focus-visible::after { outline: 3px solid var(--yellow-warm); outline-offset: -3px; }
+
+@media (max-width: 900px) {
+    .paneles { flex-direction: column; height: auto; }
+    .panel { flex: none; min-height: 76px; }
+    .panel.is-activo { min-height: 340px; padding: 22px; }
+    .panel__datos .panel__ir { margin-left: 0; }
 }
+
+/* sucursales.html: todos los paneles abiertos, 2 arriba y 3 abajo */
+.paneles--abiertos {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    height: auto;
+}
+.paneles--abiertos .panel { grid-column: span 2; min-height: 420px; }
+.paneles--abiertos .panel:nth-child(-n+2) { grid-column: span 3; }
+.paneles--abiertos .panel::before { background: linear-gradient(transparent 20%, rgba(0,0,0,.85) 72%); }
+/* En los angostos el botón va siempre debajo de los datos */
+.paneles--abiertos .panel:nth-child(n+3) p { flex-basis: 100%; }
+.paneles--abiertos .panel:nth-child(n+3) .panel__ir { margin: 8px 0 0; }
+
+@media (max-width: 1100px) {
+    .paneles--abiertos .panel:nth-child(n) { grid-column: span 3; }
+    .paneles--abiertos .panel:first-child { grid-column: 1 / -1; }
+    .paneles--abiertos .panel p { flex-basis: 100%; }
+    .paneles--abiertos .panel .panel__ir { margin: 8px 0 0; }
+}
+@media (max-width: 700px) {
+    .paneles--abiertos .panel:nth-child(n) { grid-column: 1 / -1; min-height: 360px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .panel { transition: none; }
+}
+
 /* =========================================================
    SECCIÓN NOSOTROS (Rediseño Premium)
 ========================================================= */
@@ -917,7 +910,7 @@ a{ color:inherit; }
 
 /* Íconos con fondo suave */
 .feature-icon {
-    font-size: 1.8rem;
+    color: var(--black);
     margin-bottom: 20px;
     display: inline-flex;
     align-items: center;
@@ -983,7 +976,7 @@ a{ color:inherit; }
 
 .productos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(4, 1fr); /* 8 productos: 2 filas completas */
     gap: 20px; /* Separación entre cuadros */
     max-width: 1400px;
     margin: 0 auto;
@@ -991,6 +984,8 @@ a{ color:inherit; }
 
 /* Contenedor de cada producto */
 .producto-item {
+    display: block;
+    text-decoration: none;
     position: relative;
     height: 300px;
     overflow: hidden;
@@ -1048,26 +1043,32 @@ a{ color:inherit; }
 }
 
 /* ✨ AQUÍ ESTÁ LA MAGIA AL PASAR EL MOUSE ✨ */
-.producto-item:hover img {
+.producto-item:is(:hover, :focus-visible) img {
     transform: scale(1.08); /* La imagen hace un pequeño zoom */
 }
 
-.producto-item:hover .producto-overlay {
+.producto-item:is(:hover, :focus-visible) .producto-overlay {
     /* Oscurecemos un poco más el fondo al hacer hover */
     background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 60%, rgba(0,0,0,0.2) 100%);
 }
 
-.producto-item:hover .producto-overlay h3 {
+.producto-item:is(:hover, :focus-visible) .producto-overlay h3 {
     margin-bottom: 5px; /* Empuja el título hacia arriba */
 }
 
-.producto-item:hover .producto-overlay p {
+.producto-item:is(:hover, :focus-visible) .producto-overlay p {
     opacity: 1;
     max-height: 100px; /* Permite que el texto se despliegue */
     transform: translateY(0);
 }
 
 /* Responsive */
+@media (max-width: 992px) {
+    .productos-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+    .productos-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 768px) {
     .productos {
         padding: 80px 6%;

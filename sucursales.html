@@ -7,6 +7,14 @@
     <title>Sucursales | Arquetipo</title>
     <meta name="description" content="Direcciones, teléfonos y correos de Arquetipo en Santiago, Quilicura, Coquimbo, Antofagasta y Talca.">
     <meta name="theme-color" content="#0d0d0d">
+    <link rel="icon" href="./Assets/IMG/icono.png">
+    <link rel="apple-touch-icon" href="./Assets/IMG/icono.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:title" content="Sucursales | Arquetipo">
+    <meta property="og:description" content="Direcciones, teléfonos y correos de Arquetipo en Santiago, Quilicura, Coquimbo, Antofagasta y Talca.">
+    <!-- Al publicar, poner aquí la dirección completa (https://...) o la imagen no aparece en WhatsApp -->
+    <meta property="og:image" content="./Assets/IMG/compartir.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,6 +42,7 @@
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="galeria.html">Galería</a></li>
                 <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="sucursales.html" aria-current="page">Sucursales</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
 
@@ -48,60 +57,65 @@
         </section>
 
         <section class="sucursales">
-            <div class="sucursales-grid">
-
-                <article class="sucursal-card">
-                    <div class="sucursal-img"><img loading="lazy" src="./Assets/IMG/sucursal-santiago.jpg" alt="Sucursal Santiago"></div>
-                    <div class="sucursal-content">
-                        <h2>Santiago</h2>
-                        <p class="sucursal-dir">Exposición 1354</p>
-                        <p class="sucursal-tel"><a href="tel:+56227835800">(56-2) 2783 58 00</a></p>
-                        <a href="https://maps.google.com/?q=Exposicion+1354+Santiago" target="_blank" rel="noopener" class="enlace">Cómo llegar</a>
-                        <a href="mailto:distribuidora@arquetipo.cl" class="sucursal-btn">distribuidora@arquetipo.cl</a>
+            <div class="paneles paneles--abiertos">
+                <article class="panel is-activo">
+                    <img loading="lazy" src="./Assets/IMG/sucursal-santiago.jpg" alt="Sucursal Santiago" width="684" height="436">
+                    <h2>Santiago</h2>
+                    <div class="panel__datos">
+                        <p>Exposición 1354</p>
+                        <p>
+                            <a href="tel:+56227835800">(56-2) 2783 58 00</a><br>
+                            <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                        </p>
+                        <a href="https://maps.google.com/?q=Exposicion+1354+Santiago" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Santiago">Cómo llegar</a>
                     </div>
                 </article>
-
-                <article class="sucursal-card">
-                    <div class="sucursal-img"><img loading="lazy" src="./Assets/IMG/sucursal-quilicura.jpg" alt="Sucursal Quilicura"></div>
-                    <div class="sucursal-content">
-                        <h2>Quilicura</h2>
-                        <p class="sucursal-dir">Cerro Santa Lucía 9985</p>
-                        <p class="sucursal-tel"><a href="tel:+56227835800">(56-2) 2783 58 00</a></p>
-                        <a href="https://maps.google.com/?q=Cerro+Santa+Lucia+9985+Quilicura" target="_blank" rel="noopener" class="enlace">Cómo llegar</a>
-                        <a href="mailto:distribuidora@arquetipo.cl" class="sucursal-btn">distribuidora@arquetipo.cl</a>
+                <article class="panel is-activo">
+                    <img loading="lazy" src="./Assets/IMG/sucursal-quilicura.jpg" alt="Sucursal Quilicura" width="684" height="436">
+                    <h2>Quilicura</h2>
+                    <div class="panel__datos">
+                        <p>Cerro Santa Lucía 9985</p>
+                        <p>
+                            <a href="tel:+56227835800">(56-2) 2783 58 00</a><br>
+                            <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                        </p>
+                        <a href="https://maps.google.com/?q=Cerro+Santa+Lucia+9985+Quilicura" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Quilicura">Cómo llegar</a>
                     </div>
                 </article>
-
-                <article class="sucursal-card">
-                    <div class="sucursal-img"><img loading="lazy" src="./Assets/IMG/sucursal-coquimbo.jpg" alt="Sucursal Coquimbo"></div>
-                    <div class="sucursal-content">
-                        <h2>Coquimbo</h2>
-                        <p class="sucursal-dir">La Cantera 627</p>
-                        <p class="sucursal-tel"><a href="tel:+56512316532">(56-51) 2316 532</a> <a href="tel:+56512316527">(56-51) 2316 527</a></p>
-                        <a href="https://maps.google.com/?q=La+Cantera+627+Coquimbo" target="_blank" rel="noopener" class="enlace">Cómo llegar</a>
-                        <a href="mailto:ventascoquimbo@arquetipo.cl" class="sucursal-btn">ventascoquimbo@arquetipo.cl</a>
+                <article class="panel is-activo">
+                    <img loading="lazy" src="./Assets/IMG/sucursal-coquimbo.jpg" alt="Sucursal Coquimbo" width="684" height="436" style="object-position: 35% 50%">
+                    <h2>Coquimbo</h2>
+                    <div class="panel__datos">
+                        <p>La Cantera 627</p>
+                        <p>
+                            <a href="tel:+56512316532">(56-51) 2316 532</a> · <a href="tel:+56512316527">(56-51) 2316 527</a><br>
+                            <a href="mailto:ventascoquimbo@arquetipo.cl">ventascoquimbo@arquetipo.cl</a>
+                        </p>
+                        <a href="https://maps.google.com/?q=La+Cantera+627+Coquimbo" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Coquimbo">Cómo llegar</a>
                     </div>
                 </article>
-
-                <article class="sucursal-card">
-                    <div class="sucursal-img"><img loading="lazy" src="./Assets/IMG/sucursal-antofagasta.jpg" alt="Sucursal Antofagasta"></div>
-                    <div class="sucursal-content">
-                        <h2>Antofagasta</h2>
-                        <p class="sucursal-dir">Av. Iquique 5603 - Bodega 5</p>
-                        <p class="sucursal-tel"><a href="tel:+56552690908">(56-55) 269 09 08</a> <a href="tel:+56552690910">(56-55) 269 09 10</a></p>
-                        <a href="https://maps.google.com/?q=Av+Iquique+5603+Antofagasta" target="_blank" rel="noopener" class="enlace">Cómo llegar</a>
-                        <a href="mailto:antofagasta@arquetipo.cl" class="sucursal-btn">antofagasta@arquetipo.cl</a>
+                <article class="panel is-activo">
+                    <img loading="lazy" src="./Assets/IMG/sucursal-antofagasta.jpg" alt="Sucursal Antofagasta" width="684" height="436" style="object-position: left top">
+                    <h2>Antofagasta</h2>
+                    <div class="panel__datos">
+                        <p>Av. Iquique 5603 - Bodega 5</p>
+                        <p>
+                            <a href="tel:+56552690908">(56-55) 269 09 08</a> · <a href="tel:+56552690910">(56-55) 269 09 10</a><br>
+                            <a href="mailto:antofagasta@arquetipo.cl">antofagasta@arquetipo.cl</a>
+                        </p>
+                        <a href="https://maps.google.com/?q=Av+Iquique+5603+Antofagasta" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Antofagasta">Cómo llegar</a>
                     </div>
                 </article>
-
-                <article class="sucursal-card">
-                    <div class="sucursal-img"><img loading="lazy" src="./Assets/IMG/sucursal-talca.jpg" alt="Sucursal Talca"></div>
-                    <div class="sucursal-content">
-                        <h2>Talca</h2>
-                        <p class="sucursal-dir">31 sur, Arturo Prat 23</p>
-                        <p class="sucursal-tel"><a href="tel:+56712299274">(56-71) 2299 274</a></p>
-                        <a href="https://maps.google.com/?q=Arturo+Prat+23+Talca" target="_blank" rel="noopener" class="enlace">Cómo llegar</a>
-                        <a href="mailto:talca@arquetipo.cl" class="sucursal-btn">talca@arquetipo.cl</a>
+                <article class="panel is-activo">
+                    <img loading="lazy" src="./Assets/IMG/sucursal-talca.jpg" alt="Sucursal Talca" width="684" height="436" style="object-position: 10% 50%">
+                    <h2>Talca</h2>
+                    <div class="panel__datos">
+                        <p>31 sur, Arturo Prat 23</p>
+                        <p>
+                            <a href="tel:+56712299274">(56-71) 2299 274</a><br>
+                            <a href="mailto:talca@arquetipo.cl">talca@arquetipo.cl</a>
+                        </p>
+                        <a href="https://maps.google.com/?q=Arturo+Prat+23+Talca" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Talca">Cómo llegar</a>
                     </div>
                 </article>
             </div>

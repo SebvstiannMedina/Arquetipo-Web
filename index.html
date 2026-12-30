@@ -4,16 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arquetipo | Construimos ideas que dejan huella</title>
-    <meta name="description"
-        content="Arquetipo — diseño, planificación y ejecución de proyectos con altos estándares de calidad. Solicita tu cotización.">
+    <title>Cristales, termopaneles y aluminio a medida | Arquetipo</title>
+    <meta name="description" content="Cristales templados, laminados, termopaneles, aluminio y quincallería a medida. Más de 35 años, 5 sucursales y despacho a todo Chile. Cotiza en línea.">
     <meta name="theme-color" content="#0d0d0d">
+    <link rel="icon" href="./Assets/IMG/icono.png">
+    <link rel="apple-touch-icon" href="./Assets/IMG/icono.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:title" content="Cristales, termopaneles y aluminio a medida | Arquetipo">
+    <meta property="og:description" content="Cristales templados, laminados, termopaneles, aluminio y quincallería a medida. Más de 35 años, 5 sucursales y despacho a todo Chile. Cotiza en línea.">
+    <!-- Al publicar, poner aquí la dirección completa (https://...) o la imagen no aparece en WhatsApp -->
+    <meta property="og:image" content="./Assets/IMG/compartir.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <!-- Datos de las sucursales para Google: actualizar si cambia una dirección o teléfono -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Arquetipo",
+  "description": "Cristales, aluminio y quincallería para proyectos en todo Chile.",
+  "sameAs": [
+    "https://www.instagram.com/arquetipo_sa"
+  ],
+  "department": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Arquetipo Santiago",
+      "telephone": "+56227835800",
+      "email": "distribuidora@arquetipo.cl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Exposición 1354",
+        "addressLocality": "Santiago",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Arquetipo Quilicura",
+      "telephone": "+56227835800",
+      "email": "distribuidora@arquetipo.cl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cerro Santa Lucía 9985",
+        "addressLocality": "Quilicura",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Arquetipo Coquimbo",
+      "telephone": [
+        "+56512316532",
+        "+56512316527"
+      ],
+      "email": "ventascoquimbo@arquetipo.cl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "La Cantera 627",
+        "addressLocality": "Coquimbo",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Arquetipo Antofagasta",
+      "telephone": [
+        "+56552690908",
+        "+56552690910"
+      ],
+      "email": "antofagasta@arquetipo.cl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Iquique 5603, Bodega 5",
+        "addressLocality": "Antofagasta",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Arquetipo Talca",
+      "telephone": "+56712299274",
+      "email": "talca@arquetipo.cl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "31 sur, Arturo Prat 23",
+        "addressLocality": "Talca",
+        "addressCountry": "CL"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 
 <body>
@@ -35,6 +122,7 @@
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="galeria.html">Galería</a></li>
                 <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="sucursales.html">Sucursales</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
 
@@ -48,7 +136,7 @@
             <p>Soluciones profesionales, proyectos personalizados y atención enfocada en cada cliente.</p>
             <div class="hero-buttons">
                 <a href="contacto.html" class="btn-primary">Solicitar Cotización</a>
-                <a href="#proyectos" class="btn-secondary">Ver Proyectos</a>
+                <a href="#proyectos" class="btn-secondary">Ver Soluciones</a>
             </div>
         </div>
     </section>
@@ -62,76 +150,76 @@
         <div class="productos-grid">
 
             <!-- Templados -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-templados.jpg" alt="Templados">
+            <a class="producto-item" href="servicios.html#templados">
+                <img loading="lazy" src="./Assets/IMG/producto-templados.jpg" alt="Templados">
                 <div class="producto-overlay">
                     <h3>Templados</h3>
                     <p>Ideales para barandas, mamparas de baño y fachadas de alta resistencia.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Templados Laminados -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-laminados.jpg" alt="Templados Laminados">
+            <a class="producto-item" href="servicios.html#laminados">
+                <img loading="lazy" src="./Assets/IMG/producto-laminados.jpg" alt="Templados Laminados">
                 <div class="producto-overlay">
                     <h3>Templados Laminados</h3>
                     <p>Máxima seguridad para techos, pérgolas y divisiones de oficina.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Vidrios Blindados -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-blindados.jpg" alt="Vidrios Blindados">
+            <a class="producto-item" href="servicios.html#blindados">
+                <img loading="lazy" src="./Assets/IMG/producto-blindados.jpg" alt="Vidrios Blindados">
                 <div class="producto-overlay">
                     <h3>Vidrios Blindados</h3>
                     <p>Protección superior para bancos, joyerías y oficinas de alta seguridad.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Termopaneles -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-termopaneles.jpg" alt="Termopaneles">
+            <a class="producto-item" href="servicios.html#termopaneles">
+                <img loading="lazy" src="./Assets/IMG/producto-termopaneles.jpg" alt="Termopaneles">
                 <div class="producto-overlay">
                     <h3>Termopaneles</h3>
                     <p>Aislamiento térmico y acústico perfecto para ventanales y oficinas.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Cristales -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-cristales.jpg" alt="Cristales">
+            <a class="producto-item" href="servicios.html#cristales">
+                <img loading="lazy" src="./Assets/IMG/producto-cristales.jpg" alt="Cristales">
                 <div class="producto-overlay">
                     <h3>Cristales</h3>
                     <p>Versatilidad y diseño para mesas, repisas y proyectos a medida.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Aluminio -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-aluminio.jpg" alt="Aluminio">
+            <a class="producto-item" href="servicios.html#aluminio">
+                <img loading="lazy" src="./Assets/IMG/producto-aluminio.jpg" alt="Aluminio">
                 <div class="producto-overlay">
                     <h3>Aluminio</h3>
                     <p>Estructuras livianas y duraderas para ventanas, puertas y closets.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Quincallería -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-quincalleria.jpg" alt="Quincallería">
+            <a class="producto-item" href="servicios.html#quincalleria">
+                <img loading="lazy" src="./Assets/IMG/producto-quincalleria.jpg" alt="Quincallería">
                 <div class="producto-overlay">
                     <h3>Quincallería</h3>
                     <p>Herrajes y accesorios de la más alta calidad para vidrio y aluminio.</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Corte y Pulido -->
-            <div class="producto-item">
-                <img src="./Assets/IMG/producto-corte.jpg" alt="Corte y Pulido">
+            <a class="producto-item" href="servicios.html#corte">
+                <img loading="lazy" src="./Assets/IMG/producto-corte.jpg" alt="Corte y Pulido">
                 <div class="producto-overlay">
                     <h3>Corte y Pulido</h3>
                     <p>Terminaciones precisas y a medida para cualquier tipo de cristal.</p>
                 </div>
-            </div>
+            </a>
 
         </div>
     </section>
@@ -158,7 +246,7 @@
 
                 <ul class="about__stats">
                     <li><strong>+35</strong><span>Años de experiencia</span></li>
-                    <li><strong>4</strong><span>Sucursales en Chile</span></li>
+                    <li><strong>5</strong><span>Sucursales en Chile</span></li>
                     <li><strong>100%</strong><span>Cobertura Nacional</span></li>
                 </ul>
             </div>
@@ -166,7 +254,7 @@
             <!-- Columna Derecha: Compromiso y Tecnología -->
             <div class="about__features reveal">
                 <div class="feature-card">
-                    <div class="feature-icon">⚙️</div>
+                    <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 5.6L3.5 17a2.1 2.1 0 0 0 3 3l5.200-5.200a4.500 4.500 0 0 0 5.600-6L14.500 11.600 12.400 9.500z"/></svg></div>
                     <div>
                         <h3>Comprometidos con tu próximo proyecto</h3>
                         <p>
@@ -179,11 +267,12 @@
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon">📍</div>
+                    <div class="feature-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></div>
                     <div>
                         <h3>Presencia en todo Chile</h3>
                         <p>
-                            Con sucursales estratégicamente ubicadas en Santiago, Antofagasta, Coquimbo y Talca,
+                            Con sucursales estratégicamente ubicadas en Santiago, Quilicura, Coquimbo, Antofagasta y
+                            Talca,
                             aseguramos una cobertura eficiente y despachos rápidos y seguros a lo largo de todo el país.
                             En Arquetipo, miramos hacia el futuro, siempre innovando y perfeccionando nuestros procesos
                             para ser el socio ideal en todos tus proyectos.
@@ -199,8 +288,8 @@
     <section class="gallery" id="galeria">
         <div class="section-header">
             <span>GALERÍA</span>
-            <h2>Nuestro trabajo en imágenes</h2>
-            <p>Una mirada a algunos de los espacios y obras que hemos desarrollado.</p>
+            <h2>Así trabajamos</h2>
+            <p>Una mirada a nuestra planta, equipos y procesos.</p>
         </div>
         <div class="gallery-grid">
             <img loading="lazy" src="./Assets/IMG/planta-general.jpg"
@@ -215,184 +304,138 @@
     <!-- PROYECTOS -->
     <section class="projects" id="proyectos">
         <div class="section-header dark">
-            <span>PORTAFOLIO</span>
-            <h2>Proyectos Destacados</h2>
-            <p>Algunos de nuestros trabajos reflejan el compromiso, profesionalismo y calidad que nos caracteriza.</p>
+            <h2>Soluciones para cada proyecto</h2>
+            <p>Cristal y aluminio para oficinas, locales comerciales e industria.</p>
         </div>
 
-        <!-- PROVISORIO: fotos de internet (CC0). Reemplazar por obras reales de Arquetipo antes de publicar -->
+        <!-- PROVISORIO: fotos de internet (CC0). Reemplazar por obras reales de Arquetipo cuando haya fotos -->
         <div class="projects-grid">
-            <article class="project-card">
+            <a class="project-card" href="proyectos.html">
                 <img loading="lazy" src="./Assets/IMG/referencia-corporativo.jpg"
-                    alt="Proyecto corporativo">
+                    alt="">
                 <div class="project-info">
                     <span>Imagen referencial</span>
-                    <h3>Proyecto Corporativo</h3>
+                    <h3>Corporativo</h3>
                 </div>
-            </article>
-            <article class="project-card">
+            </a>
+            <a class="project-card" href="proyectos.html">
                 <img loading="lazy" src="./Assets/IMG/referencia-comercial.jpg"
-                    alt="Desarrollo comercial">
+                    alt="">
                 <div class="project-info">
                     <span>Imagen referencial</span>
-                    <h3>Desarrollo Comercial</h3>
+                    <h3>Comercial</h3>
                 </div>
-            </article>
-            <article class="project-card">
+            </a>
+            <a class="project-card" href="proyectos.html">
                 <img loading="lazy" src="./Assets/IMG/referencia-industrial.jpg"
-                    alt="Proyecto industrial">
+                    alt="">
                 <div class="project-info">
                     <span>Imagen referencial</span>
-                    <h3>Proyecto Industrial</h3>
+                    <h3>Industrial</h3>
                 </div>
-            </article>
+            </a>
         </div>
     </section>
 
-    <!--Seccion para sucursales-->
-
     <!-- SUCURSALES -->
     <section class="sucursales" id="sucursales">
-        <div class="section-header">
-            <span>NUESTRA RED</span>
-            <h2>Nuestras Sucursales</h2>
-            <p>Encuentra la oficina más cercana y contáctanos directamente.</p>
-        </div>
+        <h2 class="paneles__titulo">Nuestras sucursales</h2>
 
-        <div class="sucursales-grid">
-
-            <!-- Santiago -->
-            <article class="sucursal-card">
-                <div class="sucursal-img">
-                    <img src="./Assets/IMG/expo.png" alt="Sucursal Santiago">
-                </div>
-                <div class="sucursal-content">
-                    <h3>Santiago</h3>
-                    <p class="sucursal-dir">
-                        <span>📍</span> Exposición 1354 <a href="https://maps.google.com/?q=Exposicion+1354+Santiago"
-                            target="_blank">→</a>
+        <!-- El panel con "is-activo" es el que parte abierto (ver paginas.js) -->
+        <div class="paneles">
+            <article class="panel is-activo">
+                <img loading="lazy" src="./Assets/IMG/sucursal-santiago.jpg" alt="" width="684" height="436">
+                <h3><button type="button" aria-expanded="true" aria-controls="sede-santiago">Santiago</button></h3>
+                <div class="panel__datos" id="sede-santiago">
+                    <p>Exposición 1354</p>
+                    <p>
+                        <a href="tel:+56227835800">(56-2) 2783 58 00</a><br>
+                        <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
                     </p>
-                    <p class="sucursal-tel">
-                        <span>📞</span> <a href="tel:+56227835800">(56-2) 2783 58 00</a>
-                    </p>
-                    <a href="mailto:distribuidora@arquetipo.cl" class="sucursal-btn">
-                        ✉️ distribuidora@arquetipo.cl
-                    </a>
+                    <a href="https://maps.google.com/?q=Exposicion+1354+Santiago" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Santiago">Cómo llegar</a>
                 </div>
             </article>
-
-            <!-- Quilicura -->
-            <article class="sucursal-card">
-                <div class="sucursal-img">
-                    <img src="./Assets/IMG/sucursales-quilicura.png" alt="Sucursal Quilicura">
-                </div>
-                <div class="sucursal-content">
-                    <h3>Quilicura</h3>
-                    <p class="sucursal-dir">
-                        <span>📍</span> Cerro Santa Lucía 9985 <a
-                            href="https://maps.google.com/?q=Cerro+Santa+Lucia+9985+Quilicura" target="_blank">→</a>
+            <article class="panel">
+                <img loading="lazy" src="./Assets/IMG/sucursal-quilicura.jpg" alt="" width="684" height="436">
+                <h3><button type="button" aria-expanded="false" aria-controls="sede-quilicura">Quilicura</button></h3>
+                <div class="panel__datos" id="sede-quilicura">
+                    <p>Cerro Santa Lucía 9985</p>
+                    <p>
+                        <a href="tel:+56227835800">(56-2) 2783 58 00</a><br>
+                        <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
                     </p>
-                    <p class="sucursal-tel">
-                        <span>📞</span> <a href="tel:+56227835800">(56-2) 2783 58 00</a>
-                    </p>
-                    <a href="mailto:distribuidora@arquetipo.cl" class="sucursal-btn">
-                        ✉️ distribuidora@arquetipo.cl
-                    </a>
+                    <a href="https://maps.google.com/?q=Cerro+Santa+Lucia+9985+Quilicura" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Quilicura">Cómo llegar</a>
                 </div>
             </article>
-
-            <!-- Coquimbo -->
-            <article class="sucursal-card">
-                <div class="sucursal-img">
-                    <img src="./Assets/IMG/sucursales-coquimbo.png" alt="Sucursal Coquimbo">
-                </div>
-                <div class="sucursal-content">
-                    <h3>Coquimbo</h3>
-                    <p class="sucursal-dir">
-                        <span>📍</span> La Cantera 627 <a href="https://maps.google.com/?q=La+Cantera+627+Coquimbo"
-                            target="_blank">→</a>
+            <article class="panel">
+                <img loading="lazy" src="./Assets/IMG/sucursal-coquimbo.jpg" alt="" width="684" height="436">
+                <h3><button type="button" aria-expanded="false" aria-controls="sede-coquimbo">Coquimbo</button></h3>
+                <div class="panel__datos" id="sede-coquimbo">
+                    <p>La Cantera 627</p>
+                    <p>
+                        <a href="tel:+56512316532">(56-51) 2316 532</a> · <a href="tel:+56512316527">(56-51) 2316 527</a><br>
+                        <a href="mailto:ventascoquimbo@arquetipo.cl">ventascoquimbo@arquetipo.cl</a>
                     </p>
-                    <p class="sucursal-tel">
-                        <span>📞</span> <a href="tel:+56512316532">(56-51) 2316 532</a>
-                    </p>
-                    <a href="mailto:ventascoquimbo@arquetipo.cl" class="sucursal-btn">
-                        ✉️ ventascoquimbo@arquetipo.cl
-                    </a>
+                    <a href="https://maps.google.com/?q=La+Cantera+627+Coquimbo" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Coquimbo">Cómo llegar</a>
                 </div>
             </article>
-
-            <!-- Antofagasta -->
-            <article class="sucursal-card">
-                <div class="sucursal-img">
-                    <img src="./Assets/IMG/sucursales-antofagasta.png" alt="Sucursal Antofagasta">
-                </div>
-                <div class="sucursal-content">
-                    <h3>Antofagasta</h3>
-                    <p class="sucursal-dir">
-                        <span>📍</span> Av. Iquique 5603 - Bodega 5 <a
-                            href="https://maps.google.com/?q=Av+Iquique+5603+Antofagasta" target="_blank">→</a>
+            <article class="panel">
+                <img loading="lazy" src="./Assets/IMG/sucursal-antofagasta.jpg" alt="" width="684" height="436" style="object-position: left top">
+                <h3><button type="button" aria-expanded="false" aria-controls="sede-antofagasta">Antofagasta</button></h3>
+                <div class="panel__datos" id="sede-antofagasta">
+                    <p>Av. Iquique 5603 - Bodega 5</p>
+                    <p>
+                        <a href="tel:+56552690908">(56-55) 269 09 08</a> · <a href="tel:+56552690910">(56-55) 269 09 10</a><br>
+                        <a href="mailto:antofagasta@arquetipo.cl">antofagasta@arquetipo.cl</a>
                     </p>
-                    <p class="sucursal-tel">
-                        <span>📞</span> <a href="tel:+56552690908">(55) 269 09 08</a>
-                    </p>
-                    <a href="mailto:antofagasta@arquetipo.cl" class="sucursal-btn">
-                        ✉️ antofagasta@arquetipo.cl
-                    </a>
+                    <a href="https://maps.google.com/?q=Av+Iquique+5603+Antofagasta" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Antofagasta">Cómo llegar</a>
                 </div>
             </article>
-
-            <!-- Talca -->
-            <article class="sucursal-card">
-                <div class="sucursal-img">
-                    <img src="./Assets/IMG/sucursales-talca.png" alt="Sucursal Talca">
-                </div>
-                <div class="sucursal-content">
-                    <h3>Talca</h3>
-                    <p class="sucursal-dir">
-                        <span>📍</span> 31 sur, Arturo Prat 23 <a href="https://maps.google.com/?q=Arturo+Prat+23+Talca"
-                            target="_blank">→</a>
+            <article class="panel">
+                <img loading="lazy" src="./Assets/IMG/sucursal-talca.jpg" alt="" width="684" height="436">
+                <h3><button type="button" aria-expanded="false" aria-controls="sede-talca">Talca</button></h3>
+                <div class="panel__datos" id="sede-talca">
+                    <p>31 sur, Arturo Prat 23</p>
+                    <p>
+                        <a href="tel:+56712299274">(56-71) 2299 274</a><br>
+                        <a href="mailto:talca@arquetipo.cl">talca@arquetipo.cl</a>
                     </p>
-                    <p class="sucursal-tel">
-                        <span>📞</span> <a href="tel:+56712299274">(56-71) 2299 274</a>
-                    </p>
-                    <a href="mailto:talca@arquetipo.cl" class="sucursal-btn">
-                        ✉️ talca@arquetipo.cl
-                    </a>
+                    <a href="https://maps.google.com/?q=Arturo+Prat+23+Talca" target="_blank" rel="noopener" class="panel__ir" aria-label="Cómo llegar a Talca">Cómo llegar</a>
                 </div>
             </article>
-
         </div>
     </section>
 
     <!-- CONTACTO -->
     <section class="contacto" id="contacto">
-        <div class="contacto__wrapper">
-            <div class="contacto__intro">
-                <span class="eyebrow">CONTACTO</span>
-                <h2>Solicita tu Cotización</h2>
-                <p>Cuéntanos sobre tu proyecto y te responderemos a la brevedad.</p>
-            </div>
-
-            <form class="contacto__form" id="contactForm" novalidate>
-                <div class="form-group">
-                    <label for="nombre">Nombre</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Correo</label>
-                    <input type="email" id="email" name="email" placeholder="tu@correo.cl" required>
-                </div>
-                <div class="form-group">
-                    <label for="mensaje">Describe tu proyecto</label>
-                    <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué necesitas..." required></textarea>
-                </div>
-                <button type="submit" class="btn-primary">Enviar Solicitud</button>
-                <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
-            </form>
-        </div>
+        <h2>Cotiza tu proyecto</h2>
+        <p>Elige los productos, agrega las medidas y envía tu solicitud a la sucursal más cercana.</p>
+        <a href="contacto.html" class="btn-primary">Cotizar</a>
     </section>
 
-    <footer class="footer">
+    <footer class="footer footer--full">
+        <div class="footer__grid">
+            <div>
+                <h2>Arquetipo</h2>
+                <p>Cristales, aluminio y quincallería para proyectos en todo Chile.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="galeria.html">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sucursales.html">Sucursales</a>
+                <a href="despacho.html">Despacho</a>
+                <a href="documentos.html">Documentos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer__contacto">
+                <a href="tel:+56227835800">(56-2) 2783 58 00</a>
+                <a href="mailto:distribuidora@arquetipo.cl">distribuidora@arquetipo.cl</a>
+                <span>Exposición 1354, Santiago</span>
+                <a href="https://www.instagram.com/arquetipo_sa" target="_blank" rel="noopener">Instagram: @arquetipo_sa</a>
+            </div>
+        </div>
         <p>© 2026 Arquetipo — Todos los derechos reservados.</p>
     </footer>
 
